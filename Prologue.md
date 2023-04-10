@@ -1,4 +1,4 @@
-# Lowkey Hugo Theme
+# Introduction
 
 ![Lowkey Hugo Themes](https://raw.githubusercontent.com/nixentric/Lowkey-Hugo-Themes/main/cover.png)
 
