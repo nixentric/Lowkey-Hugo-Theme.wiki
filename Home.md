@@ -4,6 +4,6 @@
 
 # Requirements
 - HUGO_VERSION 0.110.0 (Extended)
-- NODEJS
+- Node.js
 
 # Installation
